@@ -1,0 +1,87 @@
+{
+  "navbar": {
+    "home": "Home",
+    "shop": "Shop",
+    "logout": "Logout"
+  },
+  "hero": {
+    "slogan": "Craft Calm. Create Beauty.",
+    "button": "Explore Our Creations"
+  },
+  "learning": {
+    "title": "Start Your First Cozy Design Today!",
+    "body": "Learn how to create a simple tree branch with textured leaves in this beginner-friendly punch needle tutorial. Follow along step by step and enjoy making a calm, cozy nature-inspired piece."
+  },
+  "products": {
+    "title": "Exclusive Handmade Pieces",
+    "body": "Individually crafted to stand apart, our products embody rarity, elegance, and a commitment to perfection—created for those who seek the extraordinary.",
+    "view_all_btn": "Buy our Products",
+    "page_title": "Shop Our Products",
+    "page_desc": "Handcrafted punch needle art for your home.",
+    "buy_now": "Buy Now",
+    "checkout_error": "Could not reach the server. Make sure 'npm run server' is active in a separate terminal!",
+    "items": {
+      "coffee_wall": {
+        "name": "Coffee Cup Wall Art",
+        "desc": "Beautifully detailed design for coffee lovers."
+      },
+      "birds_pillow": {
+        "name": "Birds Pillow",
+        "desc": "Capturing the warmth of birds in this cozy pillow."
+      },
+      "floral_birds": {
+        "name": "Floral Decor With Birds",
+        "desc": "Soft, colorful patterns for your home."
+      },
+      "parrot_wall": {
+        "name": "Parrot Wall Art",
+        "desc": "Colorful design that adds a touch of nature."
+      },
+      "horse_wall": {
+        "name": "Brown Horse Tableau",
+        "desc": "Cozy design for horse lovers."
+      }
+    }
+  },
+  "vision": {
+    "title": "Made by Hand, Made with Heart",
+    "intro": "Every piece from Punch Needo is crafted with care and intention. We believe in the beauty of slow living and the joy that comes from creating something meaningful with your own hands.",
+    "outro": "Our punch needle creations bring warmth, texture, and artistry into your home."
+  },
+  "footer": {
+    "heading": "Follow Our Journey",
+    "desc": "Watch tutorials and get inspired on YouTube & TikTok",
+    "youtube": "Subscribe on YouTube",
+    "tiktok": "Follow us on TikTok",
+    "slogan": "Handcrafted punch needle art",
+    "copyright": "© 2026 Punch Needo. All rights reserved."
+  },
+  "success": {
+    "title": "Order Confirmed!",
+    "message": "Thank you for your purchase! Your handcrafted piece is on its way. We'll be in touch soon!",
+    "back_btn": "Back to Home"
+  },
+  "auth": {
+    "login_title": "Login",
+    "signup_title": "Sign Up",
+    "login_btn": "Login",
+    "signup_btn": "Sign Up",
+    "or": "OR",
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "no_account": "Don't have an account?",
+    "signup_link": "Sign up",
+    "has_account": "Already have an account?",
+    "login_link": "Login",
+    "invalid_email": "Invalid email address",
+    "short_password": "Password must be at least 6 characters",
+    "required_fields": "All fields are required",
+    "invalid_credentials": "Invalid email or password",
+    "email_exists": "This email is already registered",
+    "no_google_account": "This account uses email and password. Please sign in with your email and password instead.",
+    "use_google_login": "This account uses Google Sign-In. Please sign in with Google instead.",
+    "server_error": "Server error. Please try again.",
+    "google_error": "Google sign-in failed. Please try again."
+  }
+}

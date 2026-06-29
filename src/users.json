@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Kariman Ayman",
+      "email": "karimanaymankaram@gmail.com",
+      "isGoogleUser": true
+    },
+    {
+      "id": 2,
+      "name": "Kariman",
+      "email": "kokyayman24@gmail.com",
+      "password": "$2a$10$wkBcwxAUb/tF6MkJfq0lAOZ2SNLx0fjCzbKFz41MMFSMZYDli9GOO"
+    }
+  ]
+}
